@@ -1,0 +1,6 @@
+interface:
+  display_name: "Eisenhower Matrix"
+  short_description: "Prioritize a to-do list: do, schedule, delegate, drop"
+  default_prompt: "Use $eisenhower-matrix to help me prioritize my to-do list."
+policy:
+  allow_implicit_invocation: true

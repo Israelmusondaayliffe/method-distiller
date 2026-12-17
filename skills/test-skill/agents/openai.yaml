@@ -1,0 +1,6 @@
+interface:
+  display_name: "Test Skill"
+  short_description: "Test a skill in Claude Code and Codex"
+  default_prompt: "Test this skill and give me the report"
+policy:
+  allow_implicit_invocation: true

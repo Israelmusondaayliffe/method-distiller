@@ -1,0 +1,6 @@
+interface:
+  display_name: "Write Skill"
+  short_description: "Write a sourced skill from a method map"
+  default_prompt: "Write the skill from this method map"
+policy:
+  allow_implicit_invocation: true

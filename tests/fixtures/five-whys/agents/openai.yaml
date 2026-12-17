@@ -1,0 +1,6 @@
+interface:
+  display_name: "Five Whys"
+  short_description: "Find a root cause by asking why"
+  default_prompt: "Why does our weekly report keep going out late?"
+policy:
+  allow_implicit_invocation: true

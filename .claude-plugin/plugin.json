@@ -1,0 +1,10 @@
+{
+  "name": "method-distiller",
+  "version": "0.1.0",
+  "description": "Turn a method, a person's way of working or your own know-how into a tested skill for Claude Code and Codex: research the source, grill you for what it leaves out, map what is known and unknown, write the skill, then test that it fires, stays quiet and stays true to the source.",
+  "author": { "name": "Israel Ayliffe" },
+  "homepage": "https://github.com/Israelmusondaayliffe/method-distiller",
+  "repository": "https://github.com/Israelmusondaayliffe/method-distiller",
+  "license": "MIT",
+  "keywords": ["skills", "distill", "method", "interview", "evals", "fidelity"]
+}

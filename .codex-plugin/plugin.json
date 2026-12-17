@@ -1,0 +1,26 @@
+{
+  "name": "method-distiller",
+  "version": "0.1.0",
+  "description": "Turn a method, a person's way of working or your own know-how into a tested skill for Claude Code and Codex: research the source, grill you for what it leaves out, map what is known and unknown, write the skill, then test that it fires, stays quiet and stays true to the source.",
+  "author": { "name": "Israel Ayliffe" },
+  "homepage": "https://github.com/Israelmusondaayliffe/method-distiller",
+  "repository": "https://github.com/Israelmusondaayliffe/method-distiller",
+  "license": "MIT",
+  "keywords": ["skills", "distill", "method", "interview", "evals", "fidelity"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Method Distiller",
+    "shortDescription": "Turn a method into a tested skill",
+    "longDescription": "Researches a method, interviews you with at least 15 questions, maps what is known, unknown, known unknown and unknown unknown with a source for every line, writes a skill in the shape that works in Claude Code and Codex, then tests that it fires on real asks, stays quiet on near-misses, matches held-back source examples and says unsure where the source is silent.",
+    "developerName": "Israel Ayliffe",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Distill this method into a skill",
+      "Turn my workshop guide into a skill",
+      "Test this skill I wrote"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Plain Name"
+  short_description: "Under 60 characters"
+  default_prompt: "The first real ask"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Distill Method"
+  short_description: "Turn a method or know-how into a sourced map, then a tested skill"
+  default_prompt: "Distill this method into a skill"
+policy:
+  allow_implicit_invocation: true

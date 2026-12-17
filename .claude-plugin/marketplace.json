@@ -1,0 +1,12 @@
+{
+  "name": "method-distiller",
+  "description": "method-distiller: turn a method into a tested skill, in Claude Code and Codex.",
+  "owner": { "name": "Israel Ayliffe" },
+  "plugins": [
+    {
+      "name": "method-distiller",
+      "source": "./",
+      "description": "Turn a method into a tested skill: research, grill, map, write, test."
+    }
+  ]
+}
